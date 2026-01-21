@@ -48,7 +48,7 @@
 #include "contents.typ"
 #pagebreak()
 
-#topic("Introduction", "1", "1/20")
+#topic("Introduction", "1", "1/21")
 #include "lectures/lecture-1.typ"
 #linebreak()
 
